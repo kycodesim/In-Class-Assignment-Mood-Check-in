@@ -1,0 +1,14 @@
+C:\Users\pupsr\Documents\Projects\In-Class-Assignment-Mood-Check-in\obj\Debug\net10.0\In-Class-Assignment-Mood-Check-in.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pupsr\Documents\Projects\In-Class-Assignment-Mood-Check-in\obj\Debug\net10.0\In-Class-Assignment-Mood-Check-in.AssemblyInfoInputs.cache
+C:\Users\pupsr\Documents\Projects\In-Class-Assignment-Mood-Check-in\obj\Debug\net10.0\In-Class-Assignment-Mood-Check-in.AssemblyInfo.cs
+C:\Users\pupsr\Documents\Projects\In-Class-Assignment-Mood-Check-in\obj\Debug\net10.0\In-Class-Assignment-Mood-Check-in.csproj.CoreCompileInputs.cache
+C:\Users\pupsr\Documents\Projects\In-Class-Assignment-Mood-Check-in\bin\Debug\net10.0\In-Class-Assignment-Mood-Check-in.exe
+C:\Users\pupsr\Documents\Projects\In-Class-Assignment-Mood-Check-in\bin\Debug\net10.0\In-Class-Assignment-Mood-Check-in.deps.json
+C:\Users\pupsr\Documents\Projects\In-Class-Assignment-Mood-Check-in\bin\Debug\net10.0\In-Class-Assignment-Mood-Check-in.runtimeconfig.json
+C:\Users\pupsr\Documents\Projects\In-Class-Assignment-Mood-Check-in\bin\Debug\net10.0\In-Class-Assignment-Mood-Check-in.dll
+C:\Users\pupsr\Documents\Projects\In-Class-Assignment-Mood-Check-in\bin\Debug\net10.0\In-Class-Assignment-Mood-Check-in.pdb
+C:\Users\pupsr\Documents\Projects\In-Class-Assignment-Mood-Check-in\obj\Debug\net10.0\In-Class-Assignment-Mood-Check-in.dll
+C:\Users\pupsr\Documents\Projects\In-Class-Assignment-Mood-Check-in\obj\Debug\net10.0\refint\In-Class-Assignment-Mood-Check-in.dll
+C:\Users\pupsr\Documents\Projects\In-Class-Assignment-Mood-Check-in\obj\Debug\net10.0\In-Class-Assignment-Mood-Check-in.pdb
+C:\Users\pupsr\Documents\Projects\In-Class-Assignment-Mood-Check-in\obj\Debug\net10.0\In-Class-Assignment-Mood-Check-in.genruntimeconfig.cache
+C:\Users\pupsr\Documents\Projects\In-Class-Assignment-Mood-Check-in\obj\Debug\net10.0\ref\In-Class-Assignment-Mood-Check-in.dll
